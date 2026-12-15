@@ -1,0 +1,14 @@
+.snow {
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	z-index: 0;
+	overflow: hidden;
+
+	&__flake {
+		position: absolute;
+		border-radius: 50%;
+		background: rgba(255, 255, 255, .7);
+		filter: blur(1px);
+	}
+}

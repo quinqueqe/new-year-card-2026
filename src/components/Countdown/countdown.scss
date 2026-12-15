@@ -1,0 +1,59 @@
+.countdown {
+	display: grid;
+	grid-template-columns: repeat(4, auto);
+	gap: 18px;
+	justify-content: center;
+
+	&__item {
+		display: grid;
+		grid-template-columns: auto;
+		gap: 8px;
+		justify-items: center;
+	}
+
+	&__label {
+		font-size: .85rem;
+		color: #b8b8d0;
+		text-transform: uppercase;
+		letter-spacing: 1px;
+	}
+}
+
+.digits {
+	display: grid;
+	grid-auto-flow: column;
+	gap: 6px;
+
+	&__card {
+		display: grid;
+		place-items: center;
+		width: 46px;
+		height: 62px;
+		font-size: 1.8rem;
+		font-weight: 800;
+		color: #fff;
+		background: linear-gradient(180deg, #1b2450, #0e1430);
+		border: 1px solid rgba(255, 209, 102, .6);
+		border-radius: 10px;
+		box-shadow: 0 0 14px rgba(255, 209, 102, .35), inset 0 -3px 0 rgba(0, 0, 0, .3);
+		transition: transform .2s ease, box-shadow .2s ease;
+	}
+
+	&__card:hover {
+		transform: translateY(-3px) scale(1.05);
+		box-shadow: 0 0 22px rgba(255, 209, 102, .8), inset 0 -3px 0 rgba(0, 0, 0, .3);
+	}
+}
+
+@media (max-width: 600px) {
+	.countdown {
+		grid-template-columns: repeat(2, auto);
+		gap: 14px;
+	}
+
+	.digits__card {
+		width: 36px;
+		height: 50px;
+		font-size: 1.4rem;
+	}
+}
