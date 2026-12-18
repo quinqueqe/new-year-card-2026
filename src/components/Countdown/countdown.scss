@@ -39,10 +39,7 @@
 		transition: transform .2s ease, box-shadow .2s ease;
 	}
 
-	&__card:hover {
-		transform: translateY(-3px) scale(1.05);
-		box-shadow: 0 0 22px rgba(255, 209, 102, .8), inset 0 -3px 0 rgba(0, 0, 0, .3);
-	}
+	
 }
 
 @media (max-width: 600px) {

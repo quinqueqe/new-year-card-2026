@@ -4,5 +4,5 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
 	plugins: [react()],
-	base: '/new-year-card-2026/',
+	base: '/new-year-card-2027/',
 })

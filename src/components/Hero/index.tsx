@@ -8,9 +8,9 @@ export default function Hero() {
 	return (
 		<section className={`hero ${warm ? 'hero--warm' : ''}`}>
 			<div className='hero__container container'>
-				<span className='hero__badge'>2026 уже близко</span>
+				<span className='hero__badge'>2027 уже близко</span>
 				<h1 className='hero__title'>
-					С Новым <span className='hero__accent'>2026</span> годом!
+					С Новым <span className='hero__accent'>2027</span> годом!
 				</h1>
 				<p className='hero__subtitle'>
 					Открытка-поздравление. Жми кнопки, зажигай огни и открывай подарки.
@@ -19,7 +19,7 @@ export default function Hero() {
 				<Countdown />
 
 				<button className='hero__toggle' onClick={() => setWarm(v => !v)}>
-					{warm ? '❄ Холодный режим' : '🔥 Тёплый режим'}
+					{warm ? 'Холодный режим' : 'Теплый режим'}
 				</button>
 			</div>
 		</section>
